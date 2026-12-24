@@ -19,7 +19,6 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import org.json.JSONObject;
 
-/** Local, bundled interface. The only network request checks the configured GitHub release. */
 public class MainActivity extends Activity {
     private static final String HOME = "file:///android_asset/index.html";
     private WebView web;
@@ -53,13 +52,12 @@ public class MainActivity extends Activity {
     }
 
     private void updateResult(String status, String version) {
-        final String js = "window.onUpdateResult(" + JSONObject.quote(status) + "," + JSONObject.quote(version) + ")";
+        String js = "window.onUpdateResult(" + JSONObject.quote(status) + "," + JSONObject.quote(version) + ")";
         runOnUiThread(() -> { if (!isFinishing() && web != null) web.evaluateJavascript(js, null); });
     }
 
     final class AppBridge {
         @JavascriptInterface public String version() { return BuildConfig.VERSION_NAME; }
-
         @JavascriptInterface public void checkUpdate() {
             final String repo = BuildConfig.RELEASE_REPOSITORY;
             releaseAvailable = false;
@@ -98,7 +96,6 @@ public class MainActivity extends Activity {
                 }
             });
         }
-
         @JavascriptInterface public void openRelease() {
             if (!releaseAvailable || BuildConfig.RELEASE_REPOSITORY.isEmpty()) return;
             final String url = "https://github.com/" + BuildConfig.RELEASE_REPOSITORY + "/releases/latest";
@@ -109,7 +106,6 @@ public class MainActivity extends Activity {
         }
     }
 
-    // Only stable numeric x.y.z or vx.y.z release tags are accepted.
     private static int compareVersion(String a, String b) {
         String pattern = "[vV]?[0-9]{1,6}\\.[0-9]{1,6}\\.[0-9]{1,6}";
         if (!a.matches(pattern) || !b.matches(pattern)) return Integer.MIN_VALUE;

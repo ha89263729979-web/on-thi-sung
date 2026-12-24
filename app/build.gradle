@@ -8,17 +8,15 @@ android {
         applicationId 'vn.luyenthisung.app'
         minSdk 24
         targetSdk 34
-        versionCode 2
-        versionName '1.1.0'
+        versionCode 3
+        versionName '1.2.0'
         def repo = providers.gradleProperty('GITHUB_REPOSITORY').orElse('').get()
         if (repo && !(repo ==~ /[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+/)) {
             throw new GradleException('GITHUB_REPOSITORY must be owner/repository')
         }
         buildConfigField 'String', 'RELEASE_REPOSITORY', '"' + repo + '"'
     }
-    buildFeatures {
-        buildConfig true
-    }
+    buildFeatures { buildConfig true }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
