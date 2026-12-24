@@ -8,8 +8,8 @@ android {
         applicationId 'vn.luyenthisung.app'
         minSdk 24
         targetSdk 34
-        versionCode 3
-        versionName '1.2.0'
+        versionCode 4
+        versionName '1.3.0'
         def repo = providers.gradleProperty('GITHUB_REPOSITORY').orElse('').get()
         if (repo && !(repo ==~ /[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+/)) {
             throw new GradleException('GITHUB_REPOSITORY must be owner/repository')

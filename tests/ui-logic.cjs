@@ -12,6 +12,16 @@ const go=s=>vm.runInContext(s,context),body=()=>els.get("main").innerHTML;
 const data=context.window.STUDY_CONTENT;
 assert.equal(data.questions.length,31);
 assert.equal(data.sections.length,4);
+assert.equal(data.version,'1.3.0');
+assert.equal(data.figures.length,28);
+assert.equal(data.figures.filter(f=>f.id.startsWith('pm-')).length,11);
+assert.equal(data.figures.filter(f=>f.id.startsWith('ak-')).length,17);
+assert.equal(data.questions.filter(q=>q.figureIds.length>0).length,18);
+const expectedFigures={3:['pm-02'],4:['pm-03'],5:['pm-05'],6:['pm-04'],7:['pm-06','pm-07','pm-08','pm-09','pm-10'],9:['pm-11'],10:['ak-overview','ak-03','ak-04','ak-05'],11:['ak-06','ak-07'],12:['ak-08'],13:['ak-09'],14:['ak-10'],15:['ak-11'],16:['ak-12'],17:['ak-13','ak-15','ak-16'],18:['ak-14'],19:['ak-17']};
+for(const [n,ids] of Object.entries(expectedFigures))assert.deepEqual(Array.from(data.questions[Number(n)-1].figureIds),ids);
+assert.equal(data.questions[7].figureIds.length,0);assert.equal(data.questions[19].figureIds.length,0);
+const figureIds=new Set(data.figures.map(f=>f.id));assert.equal(figureIds.size,28);
+for(const q of data.questions) for(const id of q.figureIds) assert(figureIds.has(id));
 assert.deepEqual(Array.from(data.sections,s=>data.questions.filter(q=>q.sectionId===s.id).length),[9,11,9,2]);
 const headings=[...source.matchAll(/^## \*\*(\d+)\. (.*?)\*\*[ \t]*$/gm)];
 for(let i=0;i<31;i++){
@@ -44,6 +54,11 @@ assert(store.get("lts-reviewed").includes("q10"));
 go('selectTab("docs")');assert(body().includes("Đáp án ôn thi học kỳ 9"));
 go('doc="exam";render()');assert(body().includes(data.questions[30].question.ru));
 go('openUpdate()');assert(els.get("updateMessage").textContent.includes("Chưa cấu hình"));
-go('window.onUpdateResult("new","v1.3.0")');assert(els.get("updateMessage").textContent.includes("v1.3.0"));
-for(const f of data.figures){assert(fs.existsSync(path.join(assets,f.src)));}
-console.log("PASS: 31 exact question headings and 31 exact bilingual source answers; 4 sections (9/11/9/2), Russian question display, figures and zoom, search, answer and table rendering, review persistence, document view, update states.");
+go('window.onUpdateResult("new","v1.4.0")');assert(els.get("updateMessage").textContent.includes("v1.4.0"));
+for(const f of data.figures){
+ assert(fs.existsSync(path.join(assets,f.src)));
+ assert(f.source.file.endsWith('.pdf') && f.source.page>0 && f.source.figure>0);
+ assert(f.title.ru.startsWith('Рис.'));assert(f.title.vi.startsWith('Hình '));
+ assert(f.caption.ru.includes(f.source.file)&&f.caption.vi.includes(f.source.file));
+}
+console.log("PASS: 31 exact question headings and 31 exact bilingual source answers; 4 sections (9/11/9/2), Russian question display, 28 source figures and question mapping, zoom, search, answer and table rendering, review persistence, document view, update states.");

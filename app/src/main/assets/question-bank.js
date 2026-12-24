@@ -1,5 +1,5 @@
 window.STUDY_CONTENT = {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "sections": [
     {
       "id": "s1",
@@ -83,7 +83,14 @@ window.STUDY_CONTENT = {
         "separate": false
       },
       "figureIds": [
-        "pm-overview"
+        "pm-overview",
+        "pm-02",
+        "pm-03",
+        "pm-04",
+        "pm-05",
+        "pm-06",
+        "pm-07",
+        "pm-08"
       ],
       "references": [
         "*Nguồn: Пистолет Макарова, tr. 8–9.*"
@@ -104,7 +111,7 @@ window.STUDY_CONTENT = {
         "separate": false
       },
       "figureIds": [
-        "pm-overview"
+        "pm-02"
       ],
       "references": [
         "*Nguồn: Пистолет Макарова, tr. 9–10, hình 2.*"
@@ -125,7 +132,7 @@ window.STUDY_CONTENT = {
         "separate": true
       },
       "figureIds": [
-        "pm-overview"
+        "pm-03"
       ],
       "references": [
         "*Nguồn: Пистолет Макарова, tr. 10–11, hình 3.*"
@@ -146,7 +153,7 @@ window.STUDY_CONTENT = {
         "separate": true
       },
       "figureIds": [
-        "pm-overview"
+        "pm-05"
       ],
       "references": [
         "*Nguồn: Пистолет Макарова, tr. 12, hình 5.*"
@@ -167,7 +174,7 @@ window.STUDY_CONTENT = {
         "separate": false
       },
       "figureIds": [
-        "pm-overview"
+        "pm-04"
       ],
       "references": [
         "*Nguồn: Пистолет Макарова, tr. 11–12, hình 4.*"
@@ -188,7 +195,11 @@ window.STUDY_CONTENT = {
         "separate": true
       },
       "figureIds": [
-        "pm-overview"
+        "pm-06",
+        "pm-07",
+        "pm-08",
+        "pm-09",
+        "pm-10"
       ],
       "references": [
         "*Nguồn: Пистолет Макарова, tr. 12–13, hình 6–10.*"
@@ -227,7 +238,9 @@ window.STUDY_CONTENT = {
         "vi": "| Принадлежность — Phụ kiện                    | Назначение — Công dụng                                                                                 |\n| -------------------------------------------- | ------------------------------------------------------------------------------------------------------ |\n| **Кобура — Bao súng**                        | Для ношения и хранения пистолета и его принадлежностей. — Dùng để mang và bảo quản súng cùng phụ kiện. |\n| **Протирка — Dụng cụ lau súng**              | Для технического обслуживания и чистки. — Dùng để vệ sinh và bảo dưỡng.                                |\n| **Пистолетный ремешок — Dây giữ súng**       | Для закрепления пистолета и предотвращения его потери. — Dùng để giữ súng, phòng tránh thất lạc.       |\n| **Запасной магазин — Hộp tiếp đạn dự phòng** | Является частью комплекта пистолета. — Là phụ kiện dự phòng thuộc bộ trang bị của súng.                |\n\n*Nguồn: Пистолет Макарова, tr. 14, hình 11.*",
         "separate": false
       },
-      "figureIds": [],
+      "figureIds": [
+        "pm-11"
+      ],
       "references": [
         "*Nguồn: Пистолет Макарова, tr. 14, hình 11.*"
       ]
@@ -247,7 +260,10 @@ window.STUDY_CONTENT = {
         "separate": false
       },
       "figureIds": [
-        "ak-overview"
+        "ak-overview",
+        "ak-03",
+        "ak-04",
+        "ak-05"
       ],
       "references": [
         "*Nguồn: Автомат Калашникова, tr. 8–10, hình 3–5.*"
@@ -268,7 +284,8 @@ window.STUDY_CONTENT = {
         "separate": true
       },
       "figureIds": [
-        "ak-overview"
+        "ak-06",
+        "ak-07"
       ],
       "references": [
         "*Nguồn: Автомат Калашникова, tr. 10, hình 6–7.*"
@@ -289,7 +306,7 @@ window.STUDY_CONTENT = {
         "separate": true
       },
       "figureIds": [
-        "ak-overview"
+        "ak-08"
       ],
       "references": [
         "*Nguồn: Автомат Калашникова, tr. 11, hình 8.*"
@@ -310,7 +327,7 @@ window.STUDY_CONTENT = {
         "separate": true
       },
       "figureIds": [
-        "ak-overview"
+        "ak-09"
       ],
       "references": [
         "*Nguồn: Автомат Калашникова, tr. 11, hình 9.*"
@@ -331,7 +348,7 @@ window.STUDY_CONTENT = {
         "separate": true
       },
       "figureIds": [
-        "ak-overview"
+        "ak-10"
       ],
       "references": [
         "*Nguồn: Автомат Калашникова, tr. 11, hình 10.*"
@@ -352,7 +369,7 @@ window.STUDY_CONTENT = {
         "separate": true
       },
       "figureIds": [
-        "ak-overview"
+        "ak-11"
       ],
       "references": [
         "*Nguồn: Автомат Калашникова, tr. 12, hình 11.*"
@@ -373,7 +390,7 @@ window.STUDY_CONTENT = {
         "separate": true
       },
       "figureIds": [
-        "ak-overview"
+        "ak-12"
       ],
       "references": [
         "*Nguồn: Автомат Калашникова, tr. 12–13, hình 12.*"
@@ -394,7 +411,9 @@ window.STUDY_CONTENT = {
         "separate": true
       },
       "figureIds": [
-        "ak-overview"
+        "ak-13",
+        "ak-15",
+        "ak-16"
       ],
       "references": [
         "*Nguồn: Автомат Калашникова, tr. 13–14, hình 13, 15 và 16.*"
@@ -415,7 +434,7 @@ window.STUDY_CONTENT = {
         "separate": true
       },
       "figureIds": [
-        "ak-overview"
+        "ak-14"
       ],
       "references": [
         "*Nguồn: Автомат Калашникова, tr. 13, hình 14.*"
@@ -435,7 +454,9 @@ window.STUDY_CONTENT = {
         "vi": "Принадлежность автомата предназначена для его технического обслуживания, осмотра, чистки и смазки.\n\nPhụ kiện của súng được sử dụng nhằm kiểm tra, vệ sinh, bôi trơn và bảo dưỡng kỹ thuật.\n\n| Принадлежность | Tiếng Việt             |\n| -------------- | ---------------------- |\n| Шомпол         | Que thông nòng         |\n| Протирка       | Dụng cụ lau súng       |\n| Ершик          | Chổi vệ sinh           |\n| Отвертка       | Tua vít                |\n| Выколотка      | Dụng cụ đẩy chốt       |\n| Шпилька        | Chốt                   |\n| Пенал          | Hộp đựng dụng cụ       |\n| Масленка       | Bình đựng dầu bôi trơn |\n\nКроме того, в комплект входят ремень и сумка для магазинов.\n\nNgoài ra, bộ trang bị còn có dây đeo súng và túi đựng hộp tiếp đạn.\n\n*Nguồn: Автомат Калашникова, tr. 8, 14, hình 17.*",
         "separate": false
       },
-      "figureIds": [],
+      "figureIds": [
+        "ak-17"
+      ],
       "references": [
         "*Nguồn: Автомат Калашникова, tr. 8, 14, hình 17.*"
       ]
@@ -674,7 +695,17 @@ window.STUDY_CONTENT = {
       "kind": "REF",
       "sectionId": "s1",
       "figureIds": [
-        "pm-overview"
+        "pm-overview",
+        "pm-02",
+        "pm-03",
+        "pm-04",
+        "pm-05",
+        "pm-06",
+        "pm-07",
+        "pm-08",
+        "pm-09",
+        "pm-10",
+        "pm-11"
       ],
       "description": {
         "ru": "Источник вопросов 1–9 · PDF, стр. 6–15",
@@ -690,7 +721,23 @@ window.STUDY_CONTENT = {
       "kind": "REF",
       "sectionId": "s2",
       "figureIds": [
-        "ak-overview"
+        "ak-01",
+        "ak-overview",
+        "ak-03",
+        "ak-04",
+        "ak-05",
+        "ak-06",
+        "ak-07",
+        "ak-08",
+        "ak-09",
+        "ak-10",
+        "ak-11",
+        "ak-12",
+        "ak-13",
+        "ak-14",
+        "ak-15",
+        "ak-16",
+        "ak-17"
       ],
       "description": {
         "ru": "Источник вопросов 10–20 · PDF, стр. 7–18",
@@ -731,8 +778,8 @@ window.STUDY_CONTENT = {
       },
       "kind": "REF",
       "description": {
-        "ru": "Название исходного PDF · файл не включён",
-        "vi": "Tên tài liệu nguồn · chưa có tệp PDF"
+        "ru": "Название исходного PDF · справочный источник",
+        "vi": "Tên tài liệu PDF nguồn · tài liệu tham chiếu"
       }
     },
     {
@@ -754,24 +801,476 @@ window.STUDY_CONTENT = {
       "id": "pm-overview",
       "src": "figures/pm-overview.png",
       "title": {
-        "ru": "Внешний вид ПМ — иллюстрация",
-        "vi": "Hình minh họa tổng quan PM"
+        "ru": "Рис. 1. Пистолет Макарова",
+        "vi": "Hình 1. Súng ngắn Makarov (PM)"
       },
       "caption": {
-        "ru": "Созданная иллюстрация общего вида; не оригинальный чертёж и не схема деталей.",
-        "vi": "Hình minh họa tạo mới về hình dạng bên ngoài; không phải bản vẽ gốc hoặc sơ đồ chi tiết."
+        "ru": "Оригинальная иллюстрация · Пистолет_Макарова.pdf, стр. 7.",
+        "vi": "Hình trích từ PDF gốc · Пистолет_Макарова.pdf, trang 7."
+      },
+      "source": {
+        "file": "Пистолет_Макарова.pdf",
+        "page": 7,
+        "figure": 1
+      }
+    },
+    {
+      "id": "pm-02",
+      "src": "figures/pm-02.png",
+      "title": {
+        "ru": "Рис. 2. Рамка со стволом и спусковой скобой",
+        "vi": "Hình 2. Khung súng, nòng và vành bảo vệ cò"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Пистолет_Макарова.pdf, стр. 10.",
+        "vi": "Hình trích từ PDF gốc · Пистолет_Макарова.pdf, trang 10."
+      },
+      "source": {
+        "file": "Пистолет_Макарова.pdf",
+        "page": 10,
+        "figure": 2
+      }
+    },
+    {
+      "id": "pm-03",
+      "src": "figures/pm-03.png",
+      "title": {
+        "ru": "Рис. 3. Затвор",
+        "vi": "Hình 3. Khóa nòng"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Пистолет_Макарова.pdf, стр. 11.",
+        "vi": "Hình trích từ PDF gốc · Пистолет_Макарова.pdf, trang 11."
+      },
+      "source": {
+        "file": "Пистолет_Макарова.pdf",
+        "page": 11,
+        "figure": 3
+      }
+    },
+    {
+      "id": "pm-04",
+      "src": "figures/pm-04.png",
+      "title": {
+        "ru": "Рис. 4. Части ударно-спускового механизма",
+        "vi": "Hình 4. Các bộ phận của cơ cấu cò và búa đập"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Пистолет_Макарова.pdf, стр. 12.",
+        "vi": "Hình trích từ PDF gốc · Пистолет_Макарова.pdf, trang 12."
+      },
+      "source": {
+        "file": "Пистолет_Макарова.pdf",
+        "page": 12,
+        "figure": 4
+      }
+    },
+    {
+      "id": "pm-05",
+      "src": "figures/pm-05.png",
+      "title": {
+        "ru": "Рис. 5. Возвратная пружина",
+        "vi": "Hình 5. Lò xo hồi vị"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Пистолет_Макарова.pdf, стр. 12.",
+        "vi": "Hình trích từ PDF gốc · Пистолет_Макарова.pdf, trang 12."
+      },
+      "source": {
+        "file": "Пистолет_Макарова.pdf",
+        "page": 12,
+        "figure": 5
+      }
+    },
+    {
+      "id": "pm-06",
+      "src": "figures/pm-06.png",
+      "title": {
+        "ru": "Рис. 6. Рукоятка с винтом",
+        "vi": "Hình 6. Tay cầm có vít"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Пистолет_Макарова.pdf, стр. 13.",
+        "vi": "Hình trích từ PDF gốc · Пистолет_Макарова.pdf, trang 13."
+      },
+      "source": {
+        "file": "Пистолет_Макарова.pdf",
+        "page": 13,
+        "figure": 6
+      }
+    },
+    {
+      "id": "pm-07",
+      "src": "figures/pm-07.png",
+      "title": {
+        "ru": "Рис. 7. Затворная задержка",
+        "vi": "Hình 7. Bộ phận giữ khóa nòng"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Пистолет_Макарова.pdf, стр. 12.",
+        "vi": "Hình trích từ PDF gốc · Пистолет_Макарова.pdf, trang 12."
+      },
+      "source": {
+        "file": "Пистолет_Макарова.pdf",
+        "page": 12,
+        "figure": 7
+      }
+    },
+    {
+      "id": "pm-08",
+      "src": "figures/pm-08.png",
+      "title": {
+        "ru": "Рис. 8. Магазин",
+        "vi": "Hình 8. Hộp tiếp đạn"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Пистолет_Макарова.pdf, стр. 13.",
+        "vi": "Hình trích từ PDF gốc · Пистолет_Макарова.pdf, trang 13."
+      },
+      "source": {
+        "file": "Пистолет_Макарова.pdf",
+        "page": 13,
+        "figure": 8
+      }
+    },
+    {
+      "id": "pm-09",
+      "src": "figures/pm-09.png",
+      "title": {
+        "ru": "Рис. 9. Подаватель",
+        "vi": "Hình 9. Bàn nâng đạn"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Пистолет_Макарова.pdf, стр. 13.",
+        "vi": "Hình trích từ PDF gốc · Пистолет_Макарова.pdf, trang 13."
+      },
+      "source": {
+        "file": "Пистолет_Макарова.pdf",
+        "page": 13,
+        "figure": 9
+      }
+    },
+    {
+      "id": "pm-10",
+      "src": "figures/pm-10.png",
+      "title": {
+        "ru": "Рис. 10. Пружина подавателя",
+        "vi": "Hình 10. Lò xo bàn nâng đạn"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Пистолет_Макарова.pdf, стр. 13.",
+        "vi": "Hình trích từ PDF gốc · Пистолет_Макарова.pdf, trang 13."
+      },
+      "source": {
+        "file": "Пистолет_Макарова.pdf",
+        "page": 13,
+        "figure": 10
+      }
+    },
+    {
+      "id": "pm-11",
+      "src": "figures/pm-11.png",
+      "title": {
+        "ru": "Рис. 11. Принадлежность к пистолету",
+        "vi": "Hình 11. Phụ kiện súng ngắn PM"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Пистолет_Макарова.pdf, стр. 14.",
+        "vi": "Hình trích từ PDF gốc · Пистолет_Макарова.pdf, trang 14."
+      },
+      "source": {
+        "file": "Пистолет_Макарова.pdf",
+        "page": 14,
+        "figure": 11
+      }
+    },
+    {
+      "id": "ak-01",
+      "src": "figures/ak-01.png",
+      "title": {
+        "ru": "Рис. 1. Автоматы Калашникова",
+        "vi": "Hình 1. Các mẫu súng Kalashnikov"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 5.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 5."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 5,
+        "figure": 1
       }
     },
     {
       "id": "ak-overview",
       "src": "figures/ak-overview.png",
       "title": {
-        "ru": "Внешний вид автомата Калашникова — иллюстрация",
-        "vi": "Hình minh họa tổng quan Kalashnikov"
+        "ru": "Рис. 2. Устройство автомата",
+        "vi": "Hình 2. Tổng quan cấu tạo Kalashnikov"
       },
       "caption": {
-        "ru": "Созданная иллюстрация общего вида; не оригинальный чертёж и не схема деталей.",
-        "vi": "Hình minh họa tạo mới về hình dạng bên ngoài; không phải bản vẽ gốc hoặc sơ đồ chi tiết."
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 8.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 8."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 8,
+        "figure": 2
+      }
+    },
+    {
+      "id": "ak-03",
+      "src": "figures/ak-03.png",
+      "title": {
+        "ru": "Рис. 3. Ствол",
+        "vi": "Hình 3. Nòng súng"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 9.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 9."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 9,
+        "figure": 3
+      }
+    },
+    {
+      "id": "ak-04",
+      "src": "figures/ak-04.png",
+      "title": {
+        "ru": "Рис. 4. Основание мушки",
+        "vi": "Hình 4. Đế đầu ngắm"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 9.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 9."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 9,
+        "figure": 4
+      }
+    },
+    {
+      "id": "ak-05",
+      "src": "figures/ak-05.png",
+      "title": {
+        "ru": "Рис. 5. Прицел",
+        "vi": "Hình 5. Bộ phận ngắm"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 10.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 10."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 10,
+        "figure": 5
+      }
+    },
+    {
+      "id": "ak-06",
+      "src": "figures/ak-06.png",
+      "title": {
+        "ru": "Рис. 6. Ствольная коробка",
+        "vi": "Hình 6. Hộp khóa nòng"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 10.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 10."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 10,
+        "figure": 6
+      }
+    },
+    {
+      "id": "ak-07",
+      "src": "figures/ak-07.png",
+      "title": {
+        "ru": "Рис. 7. Крышка ствольной коробки",
+        "vi": "Hình 7. Nắp hộp khóa nòng"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 10.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 10."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 10,
+        "figure": 7
+      }
+    },
+    {
+      "id": "ak-08",
+      "src": "figures/ak-08.png",
+      "title": {
+        "ru": "Рис. 8. Затворная рама с газовым поршнем",
+        "vi": "Hình 8. Bệ khóa nòng cùng piston khí"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 11.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 11."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 11,
+        "figure": 8
+      }
+    },
+    {
+      "id": "ak-09",
+      "src": "figures/ak-09.png",
+      "title": {
+        "ru": "Рис. 9. Затвор",
+        "vi": "Hình 9. Khóa nòng"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 11.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 11."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 11,
+        "figure": 9
+      }
+    },
+    {
+      "id": "ak-10",
+      "src": "figures/ak-10.png",
+      "title": {
+        "ru": "Рис. 10. Возвратный механизм",
+        "vi": "Hình 10. Cơ cấu hồi vị"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 11.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 11."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 11,
+        "figure": 10
+      }
+    },
+    {
+      "id": "ak-11",
+      "src": "figures/ak-11.png",
+      "title": {
+        "ru": "Рис. 11. Газовая трубка со ствольной накладкой",
+        "vi": "Hình 11. Ống dẫn khí cùng ốp nòng phía trên"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 12.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 12."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 12,
+        "figure": 11
+      }
+    },
+    {
+      "id": "ak-12",
+      "src": "figures/ak-12.png",
+      "title": {
+        "ru": "Рис. 12. Части ударно-спускового механизма",
+        "vi": "Hình 12. Các bộ phận của cơ cấu cò và búa đập"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 12–13.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 12–13."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 12,
+        "figure": 12
+      }
+    },
+    {
+      "id": "ak-13",
+      "src": "figures/ak-13.png",
+      "title": {
+        "ru": "Рис. 13. Цевье",
+        "vi": "Hình 13. Ốp tay phía trước"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 13.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 13."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 13,
+        "figure": 13
+      }
+    },
+    {
+      "id": "ak-14",
+      "src": "figures/ak-14.png",
+      "title": {
+        "ru": "Рис. 14. Магазин",
+        "vi": "Hình 14. Hộp tiếp đạn"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 13.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 13."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 13,
+        "figure": 14
+      }
+    },
+    {
+      "id": "ak-15",
+      "src": "figures/ak-15.png",
+      "title": {
+        "ru": "Рис. 15. Штык-нож",
+        "vi": "Hình 15. Dao lê"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 14.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 14."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 14,
+        "figure": 15
+      }
+    },
+    {
+      "id": "ak-16",
+      "src": "figures/ak-16.png",
+      "title": {
+        "ru": "Рис. 16. Ножны",
+        "vi": "Hình 16. Bao dao lê"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 14.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 14."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 14,
+        "figure": 16
+      }
+    },
+    {
+      "id": "ak-17",
+      "src": "figures/ak-17.png",
+      "title": {
+        "ru": "Рис. 17. Принадлежность",
+        "vi": "Hình 17. Phụ kiện"
+      },
+      "caption": {
+        "ru": "Оригинальная иллюстрация · Автомат Калашникова.pdf, стр. 14.",
+        "vi": "Hình trích từ PDF gốc · Автомат Калашникова.pdf, trang 14."
+      },
+      "source": {
+        "file": "Автомат Калашникова.pdf",
+        "page": 14,
+        "figure": 17
       }
     }
   ]
